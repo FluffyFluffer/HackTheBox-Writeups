@@ -1,7 +1,7 @@
 # 🧪 HackTheBox — Writeups
 
 ![Platform](https://img.shields.io/badge/HackTheBox-Writeups-9FEF00?style=flat-square&logo=hackthebox&logoColor=black)
-![Machines](https://img.shields.io/badge/Machines-11-blue?style=flat-square)
+![Machines](https://img.shields.io/badge/Machines-12-blue?style=flat-square)
 ![Focus](https://img.shields.io/badge/Focus-Web%20%26%20AD%20Exploitation-informational?style=flat-square)
 
 Personal HackTheBox writeups — part **portfolio**, part **study notes for CWEE prep**.
@@ -15,17 +15,18 @@ Sorted by **difficulty** first — machine lifecycle (Starting Point / Retired) 
 
 | Machine | Difficulty | OS | Platform | Key topics |
 |---|:---:|:---:|:---:|---|
-| [**Archetype**](./Archetype/Writeup.md) | 🟢 Very Easy | 🪟 Windows | Starting Point | SMB, MSSQL `xp_cmdshell`, Impacket, PS history, WinRM |
-| [**Oopsie**](./Oopsie/Writeup.md) | 🟢 Very Easy | 🐧 Linux | Starting Point | IDOR, cookie tampering, file upload, SUID / `$PATH` hijack |
-| [**Unified**](./Unified/Writeup.md) | 🟢 Very Easy | 🐧 Linux | Starting Point | Log4Shell (CVE-2021-44228), JNDI/LDAP, MongoDB |
-| [**Alert**](./Alert/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | vhost enum, stored XSS → LFI chain, htpasswd cracking, cron / writable-include privesc |
-| [**Cap**](./Cap/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | IDOR, PCAP analysis, cleartext FTP creds, password reuse, Linux capabilities (`cap_setuid`) |
-| [**BountyHunter**](./BountyHunter/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | XXE, PHP filters, credential reuse, `eval()` injection |
-| [**Friendzone**](./Friendzone/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | DNS zone transfer, SMB, LFI → RCE, credential reuse, Python library hijack |
-| [**GoodGames**](./GoodGames/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | SQLi (sqlmap), MD5 cracking, vhost enum, SSTI (Jinja2) → RCE, Docker breakout via bind mount, SUID, password reuse |
-| [**TwoMillion**](./TwoMillion/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | JS deobfuscation, API enum, invite-code gen, mass assignment, command injection, `.env` creds, OverlayFS/FUSE privesc (CVE-2023-0386), Looney Tunables (CVE-2023-4911) |
-| [**Cronos**](./Cronos/Writeup.md) | 🟧 Medium | 🐧 Linux | Retired | DNS zone transfer, vhost enum, SQLi, command injection, Laravel cron privesc |
-| [**Shibboleth**](./Shibboleth/Writeup.md) | 🟧 Medium | 🐧 Linux | Retired | vhost enum, IPMI RAKP hash dump, Zabbix RCE, password reuse, MariaDB `wsrep_provider` (CVE-2021-27928) |
+| [**Archetype**](./HTB-Machines/Archetype/Writeup.md) | 🟢 Very Easy | 🪟 Windows | Starting Point | SMB, MSSQL `xp_cmdshell`, Impacket, PS history, WinRM |
+| [**Oopsie**](./HTB-Machines/Oopsie/Writeup.md) | 🟢 Very Easy | 🐧 Linux | Starting Point | IDOR, cookie tampering, file upload, SUID / `$PATH` hijack |
+| [**Unified**](./HTB-Machines/Unified/Writeup.md) | 🟢 Very Easy | 🐧 Linux | Starting Point | Log4Shell (CVE-2021-44228), JNDI/LDAP, MongoDB |
+| [**Alert**](./HTB-Machines/Alert/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | vhost enum, stored XSS → LFI chain, htpasswd cracking, cron / writable-include privesc |
+| [**Cap**](./HTB-Machines/Cap/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | IDOR, PCAP analysis, cleartext FTP creds, password reuse, Linux capabilities (`cap_setuid`) |
+| [**BountyHunter**](./HTB-Machines/BountyHunter/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | XXE, PHP filters, credential reuse, `eval()` injection |
+| [**Friendzone**](./HTB-Machines/Friendzone/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | DNS zone transfer, SMB, LFI → RCE, credential reuse, Python library hijack |
+| [**GoodGames**](./HTB-Machines/GoodGames/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | SQLi (sqlmap), MD5 cracking, vhost enum, SSTI (Jinja2) → RCE, Docker breakout via bind mount, SUID, password reuse |
+| [**Headless**](./HTB-Machines/Headless/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | Stored XSS → cookie theft, `User-Agent` injection, ffuf, command injection, `sudo` relative-path hijack |
+| [**TwoMillion**](./HTB-Machines/TwoMillion/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | JS deobfuscation, API enum, invite-code gen, mass assignment, command injection, `.env` creds, OverlayFS/FUSE privesc (CVE-2023-0386), Looney Tunables (CVE-2023-4911) |
+| [**Cronos**](./HTB-Machines/Cronos/Writeup.md) | 🟧 Medium | 🐧 Linux | Retired | DNS zone transfer, vhost enum, SQLi, command injection, Laravel cron privesc |
+| [**Shibboleth**](./HTB-Machines/Shibboleth/Writeup.md) | 🟧 Medium | 🐧 Linux | Retired | vhost enum, IPMI RAKP hash dump, Zabbix RCE, password reuse, MariaDB `wsrep_provider` (CVE-2021-27928) |
 
 ---
 
