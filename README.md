@@ -1,7 +1,7 @@
 # 🧪 HackTheBox — Writeups
 
 ![Platform](https://img.shields.io/badge/HackTheBox-Writeups-9FEF00?style=flat-square&logo=hackthebox&logoColor=black)
-![Machines](https://img.shields.io/badge/Machines-12-blue?style=flat-square)
+![Machines](https://img.shields.io/badge/Machines-13-blue?style=flat-square)
 ![Focus](https://img.shields.io/badge/Focus-Web%20%26%20AD%20Exploitation-informational?style=flat-square)
 
 Personal HackTheBox writeups — part **portfolio**, part **study notes for CWEE prep**.
@@ -25,6 +25,7 @@ Sorted by **difficulty** first — machine lifecycle (Starting Point / Retired) 
 | [**GoodGames**](./HTB-Machines/GoodGames/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | SQLi (sqlmap), MD5 cracking, vhost enum, SSTI (Jinja2) → RCE, Docker breakout via bind mount, SUID, password reuse |
 | [**Headless**](./HTB-Machines/Headless/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | Stored XSS → cookie theft, `User-Agent` injection, ffuf, command injection, `sudo` relative-path hijack |
 | [**TwoMillion**](./HTB-Machines/TwoMillion/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | JS deobfuscation, API enum, invite-code gen, mass assignment, command injection, `.env` creds, OverlayFS/FUSE privesc (CVE-2023-0386), Looney Tunables (CVE-2023-4911) |
+| [**Usage**](./HTB-Machines/Usage/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | vhost enum, Laravel SQLi (sqlmap), bcrypt cracking, laravel-admin file upload (CVE-2023-24249) → RCE, `.monitrc` creds, password reuse, sudo 7-Zip wildcard / symlink privesc |
 | [**Cronos**](./HTB-Machines/Cronos/Writeup.md) | 🟧 Medium | 🐧 Linux | Retired | DNS zone transfer, vhost enum, SQLi, command injection, Laravel cron privesc |
 | [**Shibboleth**](./HTB-Machines/Shibboleth/Writeup.md) | 🟧 Medium | 🐧 Linux | Retired | vhost enum, IPMI RAKP hash dump, Zabbix RCE, password reuse, MariaDB `wsrep_provider` (CVE-2021-27928) |
 
