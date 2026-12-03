@@ -1,7 +1,7 @@
 # 🧪 HackTheBox — Writeups
 
 ![Platform](https://img.shields.io/badge/HackTheBox-Writeups-9FEF00?style=flat-square&logo=hackthebox&logoColor=black)
-![Machines](https://img.shields.io/badge/Machines-13-blue?style=flat-square)
+![Machines](https://img.shields.io/badge/Machines-14-blue?style=flat-square)
 ![Focus](https://img.shields.io/badge/Focus-Web%20%26%20AD%20Exploitation-informational?style=flat-square)
 
 Personal HackTheBox writeups — part **portfolio**, part **study notes for CWEE prep**.
@@ -24,6 +24,7 @@ Sorted by **difficulty** first — machine lifecycle (Starting Point / Retired) 
 | [**Friendzone**](./HTB-Machines/Friendzone/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | DNS zone transfer, SMB, LFI → RCE, credential reuse, Python library hijack |
 | [**GoodGames**](./HTB-Machines/GoodGames/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | SQLi (sqlmap), MD5 cracking, vhost enum, SSTI (Jinja2) → RCE, Docker breakout via bind mount, SUID, password reuse |
 | [**Headless**](./HTB-Machines/Headless/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | Stored XSS → cookie theft, `User-Agent` injection, ffuf, command injection, `sudo` relative-path hijack |
+| [**OpenSource**](./HTB-Machines/OpenSource/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | exposed `.git`, credential leak, `os.path.join` path traversal → arbitrary file write / RCE, Docker pivot, chisel tunneling, Gitea, SSH key, cron `git-sync` + `pre-commit` hook → SUID privesc |
 | [**TwoMillion**](./HTB-Machines/TwoMillion/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | JS deobfuscation, API enum, invite-code gen, mass assignment, command injection, `.env` creds, OverlayFS/FUSE privesc (CVE-2023-0386), Looney Tunables (CVE-2023-4911) |
 | [**Usage**](./HTB-Machines/Usage/Writeup.md) | 🟩 Easy | 🐧 Linux | Retired | vhost enum, Laravel SQLi (sqlmap), bcrypt cracking, laravel-admin file upload (CVE-2023-24249) → RCE, `.monitrc` creds, password reuse, sudo 7-Zip wildcard / symlink privesc |
 | [**Cronos**](./HTB-Machines/Cronos/Writeup.md) | 🟧 Medium | 🐧 Linux | Retired | DNS zone transfer, vhost enum, SQLi, command injection, Laravel cron privesc |
@@ -35,6 +36,7 @@ Sorted by **difficulty** first — machine lifecycle (Starting Point / Retired) 
 
 `nmap` · `smbclient` · `impacket` · `evil-winrm` · `gobuster` / `ffuf` · `burp suite` · `cyberchef`
 `msfvenom` · `metasploit` · `john` · `marshalsec` / `rogue-jndi` · `tcpdump` · `mongo` · `mysql` / `mariadb` · `smbmap` · `dig` · `sqlmap` · `gcc` · `linpeas` · `wireshark` · `jq` · `cyberchef`
+`git` · `chisel` · `pspy` · `gitea`
 
 ---
 
